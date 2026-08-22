@@ -1,0 +1,6 @@
+{
+  "name": "SEPATUku",
+  "description": "Luxury e-commerce web application for premium footwear",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
