@@ -1,20 +1,46 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Sepatuku V2 — Premium Footwear Storefront
 
-# Run and deploy your AI Studio app
+Sepatuku V2 is a premium footwear commerce experience with product discovery, detailed product views, shopping flows, and customer account screens. It is built as a responsive single-page application.
 
-This contains everything you need to run your app locally.
+## Key Features
 
-View your app in AI Studio: https://ai.studio/apps/a93783a0-1cdb-49de-a9bd-9867d87eece9
+- Browse new drops, silhouettes, craftsmanship, and archived collections.
+- Product detail views with color, size, and image selection.
+- Cart, checkout, and purchase confirmation flows.
+- Account and dashboard screens with customer-focused navigation.
 
-## Run Locally
+## Tech Stack
 
-**Prerequisites:**  Node.js
+- **Frontend:** React 19, TypeScript, Vite
+- **Routing:** React Router
+- **Styling and UI:** Tailwind CSS 4, Motion, Lucide React
+- **Tooling:** npm, TypeScript
 
+## Project Structure
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```text
+src/
+  components/        Store navigation, product, and cart UI
+  context/           Shop and authentication state
+  data/              Product catalog and content
+  pages/              Store and account pages
+  types/              Shared TypeScript types
+  App.tsx             Routes and storefront shell
+.env.example          No environment variables are currently required
+package.json          Scripts and dependencies
+```
+
+## Local Setup
+
+**Prerequisites:** Node.js 20+ and npm. No environment variables are required for the current local build.
+
+```bash
+npm ci
+npm run dev
+```
+
+Type-check and build for production with `npx tsc --noEmit` and `npm run build`.
+
+## Live Demo
+
+[sepatuku-v2.vercel.app](https://sepatuku-v2.vercel.app)
