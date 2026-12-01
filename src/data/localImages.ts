@@ -1,37 +1,37 @@
-import sepatu1 from '../../assets/images/SEPATU1.png';
-import sepatu2 from '../../assets/images/SEPATU2.png';
-import sepatu3 from '../../assets/images/SEPATU3.png';
-import sepatu4 from '../../assets/images/SEPATU4.png';
-import sepatu5 from '../../assets/images/SEPATU5.png';
-import sepatuAirone from '../../assets/images/SEPATUAIRONE.png';
-import boxShoes from '../../assets/images/BOX-SHOES.png';
-import screen10 from '../../assets/images/screen 10.png';
-import testingg from '../../assets/images/TESTINGG.png';
-import bgFashion from '../../assets/images/BG FASHION.png';
-import bgFashion2 from '../../assets/images/BG FASHION 2.png';
-import bgKerajinan1 from '../../assets/images/BG KERAJINAN 1.png';
-import bgKerajinan2 from '../../assets/images/BG KERAJINAN 2.png';
-import bgKerajinan3 from '../../assets/images/BG KERAJINAN 3.png';
-import bgKerajinan4 from '../../assets/images/BG KERAJINAN 4.png';
-import bgKerajinan5 from '../../assets/images/BG KERAJINAN 5.png';
-import bgRapih from '../../assets/images/BG RAPIH.png';
+import runnerStudio from '../../assets/images/runner-01-studio.webp';
+import runnerFloating from '../../assets/images/runner-01-floating.webp';
+import runnerMacro from '../../assets/images/runner-01-macro.webp';
+import carbonRunnerObsidian from '../../assets/images/carbon-runner-obsidian.webp';
+import courtLowVatican from '../../assets/images/court-low-vatican.webp';
+import trainerSageSteps from '../../assets/images/trainer-sage-steps.webp';
+import parisianBitLoafer from '../../assets/images/parisian-bit-loafer.webp';
+import atelierSuedeMule from '../../assets/images/atelier-suede-mule.webp';
+import atelierGiftBox from '../../assets/images/atelier-gift-box.webp';
+import craftHandStitching from '../../assets/images/craft-hand-stitching.webp';
+import craftLeatherBench from '../../assets/images/craft-leather-bench.webp';
+import craftPortoWorkshop from '../../assets/images/craft-porto-workshop.webp';
+import craftPortoLasts from '../../assets/images/craft-porto-lasts.webp';
+import milanFlagshipSalon from '../../assets/images/milan-flagship-salon.webp';
+import milanDesignStudio from '../../assets/images/milan-design-studio.webp';
+import portoShowroom from '../../assets/images/porto-showroom.webp';
+import portoFittingSalon from '../../assets/images/porto-fitting-salon.webp';
 
 export const LOCAL_IMAGES = {
-  sepatu1,
-  sepatu2,
-  sepatu3,
-  sepatu4,
-  sepatu5,
-  sepatuAirone,
-  boxShoes,
-  screen10,
-  testingg,
-  bgFashion,
-  bgFashion2,
-  bgKerajinan1,
-  bgKerajinan2,
-  bgKerajinan3,
-  bgKerajinan4,
-  bgKerajinan5,
-  bgRapih
+  runnerStudio,
+  runnerFloating,
+  runnerMacro,
+  carbonRunnerObsidian,
+  courtLowVatican,
+  trainerSageSteps,
+  parisianBitLoafer,
+  atelierSuedeMule,
+  atelierGiftBox,
+  craftHandStitching,
+  craftLeatherBench,
+  craftPortoWorkshop,
+  craftPortoLasts,
+  milanFlagshipSalon,
+  milanDesignStudio,
+  portoShowroom,
+  portoFittingSalon
 } as const;

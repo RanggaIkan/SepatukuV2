@@ -36,13 +36,13 @@
 }
 
 .glass {
-  background: rgba(249, 248, 246, 0.85);
+  background: rgba(249, 248, 246, 0.94);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
 }
 
 .glass-champagne {
-  background: rgba(232, 220, 196, 0.6);
+  background: rgba(232, 220, 196, 0.65);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
 }
@@ -79,5 +79,3 @@
 .animate-marquee:hover {
   animation-play-state: paused;
 }
-
-
