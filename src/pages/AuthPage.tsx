@@ -56,9 +56,11 @@ const AuthPage: React.FC<AuthPageViewProps> = ({ setActiveTab }) => {
           }}
           className="flex items-center gap-2.5 cursor-pointer group text-left min-w-0"
         >
-          <div className="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-[#111315] text-white flex items-center justify-center font-bold text-xs sm:text-sm tracking-tighter group-hover:scale-105 transition-transform shrink-0">
-            S
-          </div>
+          <img
+            src={LOCAL_IMAGES.sepatukuLogo}
+            alt="SEPATUku Crest"
+            className="w-9 h-9 sm:w-10 sm:h-10 rounded-full object-cover bg-white group-hover:scale-105 transition-transform shrink-0 shadow-2xs"
+          />
           <div className="min-w-0">
             <span className="font-bold text-sm sm:text-base text-[#111315] tracking-wider uppercase block leading-none whitespace-nowrap">
               SEPATU<span className="font-light text-[#747875]">ku</span>

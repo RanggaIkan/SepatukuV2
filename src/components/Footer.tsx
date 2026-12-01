@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { ArrowRight, X } from 'lucide-react';
 import { useShop } from '../context/ShopContext';
+import { LOCAL_IMAGES } from '../data/localImages';
 import { BRAND_FOUNDED_YEAR } from '../data/products';
 import { FooterProps } from '../types';
 
@@ -75,9 +76,11 @@ const Footer: React.FC<FooterProps> = ({ setActiveTab }) => {
       <div className="max-w-[1440px] mx-auto px-6 sm:px-8 grid grid-cols-1 md:grid-cols-4 gap-12 pb-16">
         <div>
           <div className="flex items-center gap-2.5 mb-6">
-            <div className="w-8 h-8 rounded-full bg-[#111315] text-white flex items-center justify-center font-bold text-sm tracking-tighter">
-              S
-            </div>
+            <img
+              src={LOCAL_IMAGES.sepatukuLogo}
+              alt="SEPATUku Crest"
+              className="w-9 h-9 rounded-full object-cover bg-white shadow-2xs"
+            />
             <span className="font-bold text-lg text-[#111315] tracking-wider uppercase">
               SEPATU<span className="font-light text-[#747875]">ku</span>
             </span>

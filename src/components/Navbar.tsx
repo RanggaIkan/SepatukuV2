@@ -16,6 +16,7 @@ import {
 } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { useShop } from '../context/ShopContext';
+import { LOCAL_IMAGES } from '../data/localImages';
 import { ActiveTab, NavbarProps } from '../types';
 import { filterProductsByQuery } from '../utils/catalog';
 
@@ -151,9 +152,11 @@ const Navbar: React.FC<NavbarProps> = ({
             onClick={() => handleNavClick('vault')}
             className="flex items-center gap-2 sm:gap-2.5 cursor-pointer group shrink-0"
           >
-            <div className="w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-[#111315] text-white flex items-center justify-center font-bold text-xs sm:text-sm tracking-tighter group-hover:scale-105 transition-transform">
-              S
-            </div>
+            <img
+              src={LOCAL_IMAGES.sepatukuLogo}
+              alt="SEPATUku Crest"
+              className="w-8 h-8 sm:w-9 sm:h-9 rounded-full object-cover bg-white group-hover:scale-105 transition-transform shadow-2xs"
+            />
             <span className="font-bold text-sm sm:text-lg text-[#111315] tracking-wider uppercase whitespace-nowrap">
               SEPATU<span className="font-light text-[#747875]">ku</span>
             </span>

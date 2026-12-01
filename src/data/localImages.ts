@@ -15,6 +15,7 @@ import milanFlagshipSalon from '../../assets/images/milan-flagship-salon.webp';
 import milanDesignStudio from '../../assets/images/milan-design-studio.webp';
 import portoShowroom from '../../assets/images/porto-showroom.webp';
 import portoFittingSalon from '../../assets/images/porto-fitting-salon.webp';
+import sepatukuLogo from '../../assets/images/sepatuku-logo.webp';
 
 export const LOCAL_IMAGES = {
   runnerStudio,
@@ -33,5 +34,6 @@ export const LOCAL_IMAGES = {
   milanFlagshipSalon,
   milanDesignStudio,
   portoShowroom,
-  portoFittingSalon
+  portoFittingSalon,
+  sepatukuLogo
 } as const;
